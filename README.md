@@ -21,10 +21,9 @@ Full-stack features in React, Next.js, Node.js and Express, and moving a legacy 
 ## Side projects
 
 - [ComplyLoop](https://github.com/kevinsauvage/complyloop) checks React and Next.js repos against RGAA 4 and WCAG 2.2, in the source and on the running pages. It opens draft PRs with fixes and keeps an evidence log of what was verified. [Live](https://complyloop.vercel.app)
-- [ContextLayer](https://github.com/kevinsauvage/contextlayer) writes Jira tickets from a plain-language request, using evidence from your code.
+- [ContextLayer](https://github.com/kevinsauvage/contextlayer) writes Jira tickets from a plain-language request, using evidence from your code. It is a prototype. [Live](https://contextlayer-kevinsauvages-projects.vercel.app)
 - [A11yFix AI](https://github.com/kevinsauvage/RGAA-extension) is a Chrome extension that audits the current page with axe-core and custom RGAA rules, samples Core Web Vitals, and can suggest fixes through OpenAI.
 - [Oruva](https://oruva.store) is a jewelry store on Next.js 16 and Shopify, with cart, customer accounts, wishlist and predictive search in English, Spanish and French, typed end to end with GraphQL Codegen.
-- [PetPortrait AI](https://github.com/kevinsauvage/Pet-Portrait-AI) turns a pet photo into a portrait with OpenAI and sells it as a print through Shopify and Printful. [Live](https://pet-portrait-ai-psi.vercel.app)
 
 ## Tools I use
 
